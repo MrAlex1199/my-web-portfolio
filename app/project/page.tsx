@@ -35,7 +35,7 @@ const Projects = [
 	},
 	{
 		href: "/mywebecom",
-		label: "Under Redesigh UX/UI ",
+		label: "Under Redesign UX/UI",
 		handle: "MY-Web-ECom",
 		img: "/webexample/Ecom/E1.jpg",
 		description: "ร้านค้าออนไลน์ E-Commerce เต็มรูปแบบ",
@@ -86,6 +86,24 @@ const Projects = [
 		description: "เว็บไซต์ขายต้นไม้และอุปกรณ์จัดสวน",
 		tech: ["React", "Styled Components"],
 		featured: false,
+	},
+	{
+		href: "/SmartRentShareOG",
+		label: "Online",
+		handle: "SmartRentShareOG",
+		img: "/webexample/SmartRentShareOG/01.jpg",
+		description: "แพลตฟอร์มให้เช่า-ยืมของระหว่างนักศึกษา ที่รองรับทั้ง LINE LIFF และ Web Browser",
+		tech: ["Next.js", "NestJS", "MongoDB"],
+		featured: true,
+	},
+	{
+		href: "/FixMate",
+		label: "In Development",
+		handle: "FixMate_AI",
+		img: "/webexample/FixMate/01.jpg",
+		description: "แอปพลิเคชั่นให้คำแนะนำการซ่อมรถยนต์และมอเตอร์ไซค์ด้วย AI แบบครบวงจร",
+		tech: ["Flutter", "AI Google Gemini API", "PostgreSQL", "Dart"],
+		featured: true,
 	},
 ];
 
@@ -142,7 +160,7 @@ export default function Project() {
 						{featuredProjects.map((project, index) => (
 							<motion.div key={index} variants={item}>
 								<Card>
-									<Link href={project.href} className="block group">
+									<Link href={project.href} className="flex flex-col h-full group">
 										<div className="relative overflow-hidden">
 											<Image
 												src={project.img}
@@ -201,7 +219,7 @@ export default function Project() {
 						{otherProjects.map((project, index) => (
 							<motion.div key={index} variants={item}>
 								<Card>
-									<Link href={project.href} className="block group">
+									<Link href={project.href} className="flex flex-col h-full group">
 										<div className="relative overflow-hidden rounded-t-xl">
 											<Image
 												src={project.img}
@@ -221,11 +239,11 @@ export default function Project() {
 												{project.label}
 											</span>
 										</div>
-										<div className="p-5">
+										<div className="flex flex-col flex-1 p-5">
 											<h3 className="text-lg font-semibold text-white mb-2 group-hover:text-cyan-400 transition-colors">
 												{project.handle}
 											</h3>
-											<p className="text-zinc-400 text-sm mb-3 line-clamp-2">
+											<p className="text-zinc-400 text-sm mb-3 line-clamp-2 flex-1">
 												{project.description}
 											</p>
 											<div className="flex flex-wrap gap-1.5">

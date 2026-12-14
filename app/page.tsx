@@ -54,7 +54,7 @@ const Projects = [
 	},
 	{
 		href: "/mywebecom",
-		label: "Under Redesigh UX/UI",
+		label: "Under Redesign UX/UI",
 		handle: "MY-Web-ECom",
 		img: "/webexample/Ecom/E1.jpg",
 		description: "ร้านค้าออนไลน์ E-Commerce เต็มรูปแบบ",
@@ -454,7 +454,7 @@ export default function Home() {
 									transition={{ delay: index * 0.1 }}
 								>
 									<Card>
-										<Link href={project.href} className="block group">
+										<Link href={project.href} className="flex flex-col h-full group">
 											<div className="relative overflow-hidden">
 												<Image
 													src={project.img}
@@ -512,7 +512,7 @@ export default function Home() {
 									transition={{ delay: index * 0.1 }}
 								>
 									<Card>
-										<Link href={project.href} className="block group">
+										<Link href={project.href} className="flex flex-col h-full group">
 											<div className="relative overflow-hidden rounded-t-xl">
 												<Image
 													src={project.img}
@@ -533,11 +533,11 @@ export default function Home() {
 													{project.label}
 												</span>
 											</div>
-											<div className="p-5">
+											<div className="flex flex-col flex-1 p-5">
 												<h4 className="text-lg font-semibold text-white mb-2 group-hover:text-cyan-400 transition-colors">
 													{project.handle}
 												</h4>
-												<p className="text-zinc-400 text-sm mb-3">{project.description}</p>
+												<p className="text-zinc-400 text-sm mb-3 flex-1">{project.description}</p>
 												<div className="flex flex-wrap gap-1.5">
 													{project.tech.map((t, i) => (
 														<span key={i} className="px-2 py-0.5 text-xs bg-zinc-800/80 text-zinc-400 rounded">
@@ -685,7 +685,7 @@ export default function Home() {
 									<Card>
 										<div className="p-6">
 											<div className="flex items-center gap-3 mb-6">
-												<div className={`p-2 rounded-lg bg-gradient-to-r ${category.color}`}>
+												<div className={`p-2 rounded-lg text-white bg-gradient-to-r ${category.color}`}>
 													{category.icon}
 												</div>
 												<h4 className="text-lg font-semibold text-white">{category.title}</h4>

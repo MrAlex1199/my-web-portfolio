@@ -62,7 +62,7 @@ const links = [
 	},
 	{
 		name: "Email",
-		href: "mailto:t57havytanks@gmail.com",
+		href: "mailto:krittapasthipsang@gmail.com",
 		icon: <Mail size={24} />,
 		color: "hover:bg-red-500/20 hover:text-red-400",
 	},
@@ -227,7 +227,7 @@ export default function About() {
 									<div className="p-6">
 										<div className="flex items-center gap-3 mb-6">
 											<div
-												className={`p-2 rounded-lg bg-gradient-to-r ${category.color}`}
+												className={`p-2 rounded-lg text-white bg-gradient-to-r ${category.color}`}
 											>
 												{category.icon}
 											</div>
